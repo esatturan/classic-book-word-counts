@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Word counts of classic public-domain books"
+type: dataset
+authors:
+  - family-names: Turan
+    given-names: Esat
+license: CC-BY-4.0
+url: "https://www.readkinetic.com/how-long-to-read/books"
+date-released: 2026-12-04

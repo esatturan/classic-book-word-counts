@@ -1,0 +1,1307 @@
+{
+  "name": "Word counts of classic public-domain books",
+  "publisher": "ReadKinetic",
+  "url": "https://www.readkinetic.com/how-long-to-read/books",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit ReadKinetic with a link to the url above.",
+  "countedAt": "2026-12-04",
+  "method": "Counted from the Project Gutenberg plain-text file of each book. Removed before counting: the Project Gutenberg licence header and footer, and, wherever they came to more than about 1% of the book, introductions, notes and indexes added by a later editor or translator (each book's note says what was removed). Kept: the author's own prefaces and the edition's contents list. A word is a whitespace-separated run that contains a letter or a digit.",
+  "books": [
+    {
+      "slug": "huckleberry-finn",
+      "title": "The Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "words": 111080,
+      "gutenbergId": 76,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/76/pg76.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/huckleberry-finn"
+    },
+    {
+      "slug": "pinocchio",
+      "title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "words": 39872,
+      "gutenbergId": 500,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/500/pg500.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/pinocchio"
+    },
+    {
+      "slug": "the-adventures-of-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "words": 104465,
+      "gutenbergId": 1661,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-adventures-of-sherlock-holmes"
+    },
+    {
+      "slug": "tom-sawyer",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "words": 70795,
+      "gutenbergId": 74,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/74/pg74.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/tom-sawyer"
+    },
+    {
+      "slug": "the-age-of-innocence",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "words": 101303,
+      "gutenbergId": 541,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/541/pg541.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-age-of-innocence"
+    },
+    {
+      "slug": "alice-in-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "words": 26465,
+      "gutenbergId": 11,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/alice-in-wonderland"
+    },
+    {
+      "slug": "anna-karenina",
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "words": 349569,
+      "gutenbergId": 1399,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1399/pg1399.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/anna-karenina"
+    },
+    {
+      "slug": "anne-of-green-gables",
+      "title": "Anne of Green Gables",
+      "author": "L. M. Montgomery",
+      "words": 102501,
+      "gutenbergId": 45,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/45/pg45.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/anne-of-green-gables"
+    },
+    {
+      "slug": "around-the-world-in-eighty-days",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "words": 63314,
+      "gutenbergId": 103,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/103/pg103.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/around-the-world-in-eighty-days"
+    },
+    {
+      "slug": "the-autobiography-of-benjamin-franklin",
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "words": 66945,
+      "gutenbergId": 148,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-autobiography-of-benjamin-franklin"
+    },
+    {
+      "slug": "the-awakening",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "words": 64028,
+      "gutenbergId": 160,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/160/pg160.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-awakening"
+    },
+    {
+      "slug": "babbitt",
+      "title": "Babbitt",
+      "author": "Sinclair Lewis",
+      "words": 122680,
+      "gutenbergId": 1156,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1156/pg1156.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/babbitt"
+    },
+    {
+      "slug": "beyond-good-and-evil",
+      "title": "Beyond Good and Evil",
+      "author": "Friedrich Nietzsche",
+      "words": 62652,
+      "gutenbergId": 4363,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/4363/pg4363.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/beyond-good-and-evil"
+    },
+    {
+      "slug": "the-bible",
+      "title": "The Bible",
+      "author": "King James Version, 1611",
+      "words": 790016,
+      "gutenbergId": 10,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/10/pg10.txt",
+      "note": "The 31,102 verse numbers (\"1:1\", \"1:2\"...) are left out, because nobody reads them as words. ReadKinetic counts them, so the app shows 821,495 for this file.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-bible"
+    },
+    {
+      "slug": "black-beauty",
+      "title": "Black Beauty",
+      "author": "Anna Sewell",
+      "words": 59959,
+      "gutenbergId": 271,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/271/pg271.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/black-beauty"
+    },
+    {
+      "slug": "bleak-house",
+      "title": "Bleak House",
+      "author": "Charles Dickens",
+      "words": 353462,
+      "gutenbergId": 1023,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1023/pg1023.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/bleak-house"
+    },
+    {
+      "slug": "the-brothers-karamazov",
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "words": 350120,
+      "gutenbergId": 28054,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-brothers-karamazov"
+    },
+    {
+      "slug": "the-call-of-the-wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "words": 31824,
+      "gutenbergId": 215,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/215/pg215.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-call-of-the-wild"
+    },
+    {
+      "slug": "candide",
+      "title": "Candide",
+      "author": "Voltaire",
+      "words": 32554,
+      "gutenbergId": 19942,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/19942/pg19942.txt",
+      "note": "Not counted, because it is not part of the book itself: Philip Littell's introduction and the translator's notes. ReadKinetic reads the whole file, so the app shows 35,772 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/candide"
+    },
+    {
+      "slug": "a-christmas-carol",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "words": 28541,
+      "gutenbergId": 46,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/46/pg46.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-christmas-carol"
+    },
+    {
+      "slug": "civil-disobedience",
+      "title": "Civil Disobedience",
+      "author": "Henry David Thoreau",
+      "words": 9354,
+      "gutenbergId": 71,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/71/pg71.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/civil-disobedience"
+    },
+    {
+      "slug": "common-sense",
+      "title": "Common Sense",
+      "author": "Thomas Paine",
+      "words": 21982,
+      "gutenbergId": 147,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/147/pg147.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/common-sense"
+    },
+    {
+      "slug": "the-communist-manifesto",
+      "title": "The Communist Manifesto",
+      "author": "Karl Marx and Friedrich Engels",
+      "words": 11467,
+      "gutenbergId": 61,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/61/pg61.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-communist-manifesto"
+    },
+    {
+      "slug": "the-confessions-of-saint-augustine",
+      "title": "The Confessions of Saint Augustine",
+      "author": "Augustine of Hippo",
+      "words": 111821,
+      "gutenbergId": 3296,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-confessions-of-saint-augustine"
+    },
+    {
+      "slug": "a-connecticut-yankee-in-king-arthurs-court",
+      "title": "A Connecticut Yankee in King Arthur's Court",
+      "author": "Mark Twain",
+      "words": 117535,
+      "gutenbergId": 86,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/86/pg86.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-connecticut-yankee-in-king-arthurs-court"
+    },
+    {
+      "slug": "the-count-of-monte-cristo",
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "words": 460902,
+      "gutenbergId": 1184,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1184/pg1184.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-count-of-monte-cristo"
+    },
+    {
+      "slug": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "words": 203493,
+      "gutenbergId": 2554,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2554/pg2554.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/crime-and-punishment"
+    },
+    {
+      "slug": "david-copperfield",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "words": 354826,
+      "gutenbergId": 766,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/766/pg766.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/david-copperfield"
+    },
+    {
+      "slug": "a-dolls-house",
+      "title": "A Doll's House",
+      "author": "Henrik Ibsen",
+      "words": 26479,
+      "gutenbergId": 2542,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2542/pg2542.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-dolls-house"
+    },
+    {
+      "slug": "don-quixote",
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "words": 408365,
+      "gutenbergId": 996,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+      "note": "Not counted, because it is not part of the book itself: John Ormsby's translator's introduction. ReadKinetic reads the whole file, so the app shows 427,245 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/don-quixote"
+    },
+    {
+      "slug": "dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "words": 160639,
+      "gutenbergId": 345,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/dracula"
+    },
+    {
+      "slug": "dubliners",
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "words": 67516,
+      "gutenbergId": 2814,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2814/pg2814.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/dubliners"
+    },
+    {
+      "slug": "emma",
+      "title": "Emma",
+      "author": "Jane Austen",
+      "words": 157556,
+      "gutenbergId": 158,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/158/pg158.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/emma"
+    },
+    {
+      "slug": "ethan-frome",
+      "title": "Ethan Frome",
+      "author": "Edith Wharton",
+      "words": 34710,
+      "gutenbergId": 4517,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/4517/pg4517.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/ethan-frome"
+    },
+    {
+      "slug": "far-from-the-madding-crowd",
+      "title": "Far from the Madding Crowd",
+      "author": "Thomas Hardy",
+      "words": 137104,
+      "gutenbergId": 107,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/107/pg107.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/far-from-the-madding-crowd"
+    },
+    {
+      "slug": "a-farewell-to-arms",
+      "title": "A Farewell to Arms",
+      "author": "Ernest Hemingway",
+      "words": 88645,
+      "gutenbergId": 75201,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/75201/pg75201.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-farewell-to-arms"
+    },
+    {
+      "slug": "the-federalist-papers",
+      "title": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "words": 192347,
+      "gutenbergId": 1404,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1404/pg1404.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-federalist-papers"
+    },
+    {
+      "slug": "frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "words": 75041,
+      "gutenbergId": 84,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/frankenstein"
+    },
+    {
+      "slug": "great-expectations",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "words": 184477,
+      "gutenbergId": 1400,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/great-expectations"
+    },
+    {
+      "slug": "the-great-gatsby",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "words": 48106,
+      "gutenbergId": 64317,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-great-gatsby"
+    },
+    {
+      "slug": "grimms-fairy-tales",
+      "title": "Grimms' Fairy Tales",
+      "author": "Jacob and Wilhelm Grimm",
+      "words": 101109,
+      "gutenbergId": 2591,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2591/pg2591.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/grimms-fairy-tales"
+    },
+    {
+      "slug": "gullivers-travels",
+      "title": "Gulliver's Travels",
+      "author": "Jonathan Swift",
+      "words": 105078,
+      "gutenbergId": 829,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/829/pg829.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/gullivers-travels"
+    },
+    {
+      "slug": "hamlet",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "words": 31960,
+      "gutenbergId": 1524,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1524/pg1524.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/hamlet"
+    },
+    {
+      "slug": "hard-times",
+      "title": "Hard Times",
+      "author": "Charles Dickens",
+      "words": 103217,
+      "gutenbergId": 786,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/786/pg786.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/hard-times"
+    },
+    {
+      "slug": "heart-of-darkness",
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "words": 37911,
+      "gutenbergId": 219,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/219/pg219.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/heart-of-darkness"
+    },
+    {
+      "slug": "heidi",
+      "title": "Heidi",
+      "author": "Johanna Spyri",
+      "words": 91259,
+      "gutenbergId": 1448,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1448/pg1448.txt",
+      "note": "Not counted, because it is not part of the book itself: the translator's introduction. ReadKinetic reads the whole file, so the app shows 91,718 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/heidi"
+    },
+    {
+      "slug": "the-hound-of-the-baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "words": 59260,
+      "gutenbergId": 2852,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2852/pg2852.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-hound-of-the-baskervilles"
+    },
+    {
+      "slug": "the-house-of-mirth",
+      "title": "The House of Mirth",
+      "author": "Edith Wharton",
+      "words": 129169,
+      "gutenbergId": 284,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/284/pg284.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-house-of-mirth"
+    },
+    {
+      "slug": "howards-end",
+      "title": "Howards End",
+      "author": "E. M. Forster",
+      "words": 108665,
+      "gutenbergId": 2891,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2891/pg2891.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/howards-end"
+    },
+    {
+      "slug": "the-hunchback-of-notre-dame",
+      "title": "The Hunchback of Notre-Dame",
+      "author": "Victor Hugo",
+      "words": 184594,
+      "gutenbergId": 2610,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2610/pg2610.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-hunchback-of-notre-dame"
+    },
+    {
+      "slug": "the-idiot",
+      "title": "The Idiot",
+      "author": "Fyodor Dostoevsky",
+      "words": 241539,
+      "gutenbergId": 2638,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-idiot"
+    },
+    {
+      "slug": "the-iliad",
+      "title": "The Iliad",
+      "author": "Homer",
+      "words": 152757,
+      "gutenbergId": 2199,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-iliad"
+    },
+    {
+      "slug": "the-importance-of-being-earnest",
+      "title": "The Importance of Being Earnest",
+      "author": "Oscar Wilde",
+      "words": 20607,
+      "gutenbergId": 844,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/844/pg844.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-importance-of-being-earnest"
+    },
+    {
+      "slug": "the-invisible-man",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "words": 48485,
+      "gutenbergId": 5230,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/5230/pg5230.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-invisible-man"
+    },
+    {
+      "slug": "the-island-of-doctor-moreau",
+      "title": "The Island of Doctor Moreau",
+      "author": "H. G. Wells",
+      "words": 43545,
+      "gutenbergId": 159,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/159/pg159.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-island-of-doctor-moreau"
+    },
+    {
+      "slug": "jane-eyre",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "words": 185381,
+      "gutenbergId": 1260,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/jane-eyre"
+    },
+    {
+      "slug": "journey-to-the-centre-of-the-earth",
+      "title": "Journey to the Centre of the Earth",
+      "author": "Jules Verne",
+      "words": 85777,
+      "gutenbergId": 18857,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/18857/pg18857.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/journey-to-the-centre-of-the-earth"
+    },
+    {
+      "slug": "julius-caesar",
+      "title": "Julius Caesar",
+      "author": "William Shakespeare",
+      "words": 20988,
+      "gutenbergId": 1522,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1522/pg1522.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/julius-caesar"
+    },
+    {
+      "slug": "the-jungle",
+      "title": "The Jungle",
+      "author": "Upton Sinclair",
+      "words": 149183,
+      "gutenbergId": 140,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/140/pg140.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-jungle"
+    },
+    {
+      "slug": "the-jungle-book",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "words": 50838,
+      "gutenbergId": 236,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/236/pg236.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-jungle-book"
+    },
+    {
+      "slug": "kidnapped",
+      "title": "Kidnapped",
+      "author": "Robert Louis Stevenson",
+      "words": 80696,
+      "gutenbergId": 421,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/421/pg421.txt",
+      "note": "Not counted, because it is not part of the book itself: the preface Fanny Stevenson wrote for the Biographical Edition. ReadKinetic reads the whole file, so the app shows 81,903 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/kidnapped"
+    },
+    {
+      "slug": "king-lear",
+      "title": "King Lear",
+      "author": "William Shakespeare",
+      "words": 27680,
+      "gutenbergId": 1532,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1532/pg1532.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/king-lear"
+    },
+    {
+      "slug": "the-last-of-the-mohicans",
+      "title": "The Last of the Mohicans",
+      "author": "James Fenimore Cooper",
+      "words": 148434,
+      "gutenbergId": 940,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/940/pg940.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-last-of-the-mohicans"
+    },
+    {
+      "slug": "leaves-of-grass",
+      "title": "Leaves of Grass",
+      "author": "Walt Whitman",
+      "words": 121711,
+      "gutenbergId": 1322,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1322/pg1322.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/leaves-of-grass"
+    },
+    {
+      "slug": "the-legend-of-sleepy-hollow",
+      "title": "The Legend of Sleepy Hollow",
+      "author": "Washington Irving",
+      "words": 12214,
+      "gutenbergId": 41,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/41/pg41.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-legend-of-sleepy-hollow"
+    },
+    {
+      "slug": "les-miserables",
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "words": 564986,
+      "gutenbergId": 135,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/135/pg135.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/les-miserables"
+    },
+    {
+      "slug": "leviathan",
+      "title": "Leviathan",
+      "author": "Thomas Hobbes",
+      "words": 213311,
+      "gutenbergId": 3207,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/leviathan"
+    },
+    {
+      "slug": "a-little-princess",
+      "title": "A Little Princess",
+      "author": "Frances Hodgson Burnett",
+      "words": 66364,
+      "gutenbergId": 146,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/146/pg146.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-little-princess"
+    },
+    {
+      "slug": "little-women",
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "words": 192491,
+      "gutenbergId": 37106,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/37106/pg37106.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/little-women"
+    },
+    {
+      "slug": "macbeth",
+      "title": "Macbeth",
+      "author": "William Shakespeare",
+      "words": 18393,
+      "gutenbergId": 1533,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/macbeth"
+    },
+    {
+      "slug": "madame-bovary",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "words": 115663,
+      "gutenbergId": 2413,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2413/pg2413.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/madame-bovary"
+    },
+    {
+      "slug": "main-street",
+      "title": "Main Street",
+      "author": "Sinclair Lewis",
+      "words": 166082,
+      "gutenbergId": 543,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/543/pg543.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/main-street"
+    },
+    {
+      "slug": "the-maltese-falcon",
+      "title": "The Maltese Falcon",
+      "author": "Dashiell Hammett",
+      "words": 66541,
+      "gutenbergId": 77600,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/77600/pg77600.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-maltese-falcon"
+    },
+    {
+      "slug": "mansfield-park",
+      "title": "Mansfield Park",
+      "author": "Jane Austen",
+      "words": 159713,
+      "gutenbergId": 141,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/141/pg141.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/mansfield-park"
+    },
+    {
+      "slug": "metamorphosis",
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "words": 21934,
+      "gutenbergId": 5200,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/5200/pg5200.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/metamorphosis"
+    },
+    {
+      "slug": "middlemarch",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "words": 316339,
+      "gutenbergId": 145,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/145/pg145.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/middlemarch"
+    },
+    {
+      "slug": "a-midsummer-nights-dream",
+      "title": "A Midsummer Night's Dream",
+      "author": "William Shakespeare",
+      "words": 17281,
+      "gutenbergId": 1514,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1514/pg1514.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-midsummer-nights-dream"
+    },
+    {
+      "slug": "moby-dick",
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "words": 212760,
+      "gutenbergId": 2701,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/moby-dick"
+    },
+    {
+      "slug": "mrs-dalloway",
+      "title": "Mrs Dalloway",
+      "author": "Virginia Woolf",
+      "words": 63530,
+      "gutenbergId": 71865,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/71865/pg71865.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/mrs-dalloway"
+    },
+    {
+      "slug": "much-ado-about-nothing",
+      "title": "Much Ado About Nothing",
+      "author": "William Shakespeare",
+      "words": 22659,
+      "gutenbergId": 1519,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1519/pg1519.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/much-ado-about-nothing"
+    },
+    {
+      "slug": "the-murder-of-roger-ackroyd",
+      "title": "The Murder of Roger Ackroyd",
+      "author": "Agatha Christie",
+      "words": 70420,
+      "gutenbergId": 69087,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/69087/pg69087.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-murder-of-roger-ackroyd"
+    },
+    {
+      "slug": "the-mysterious-affair-at-styles",
+      "title": "The Mysterious Affair at Styles",
+      "author": "Agatha Christie",
+      "words": 56507,
+      "gutenbergId": 863,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/863/pg863.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-mysterious-affair-at-styles"
+    },
+    {
+      "slug": "narrative-of-the-life-of-frederick-douglass",
+      "title": "Narrative of the Life of Frederick Douglass",
+      "author": "Frederick Douglass",
+      "words": 40744,
+      "gutenbergId": 23,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/23/pg23.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/narrative-of-the-life-of-frederick-douglass"
+    },
+    {
+      "slug": "northanger-abbey",
+      "title": "Northanger Abbey",
+      "author": "Jane Austen",
+      "words": 77222,
+      "gutenbergId": 121,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/121/pg121.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/northanger-abbey"
+    },
+    {
+      "slug": "notes-from-underground",
+      "title": "Notes from Underground",
+      "author": "Fyodor Dostoevsky",
+      "words": 44010,
+      "gutenbergId": 600,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/600/pg600.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/notes-from-underground"
+    },
+    {
+      "slug": "the-odyssey",
+      "title": "The Odyssey",
+      "author": "Homer",
+      "words": 117432,
+      "gutenbergId": 1727,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+      "note": "Not counted, because it is not part of the book itself: Samuel Butler's two prefaces and his notes. ReadKinetic reads the whole file, so the app shows 129,376 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-odyssey"
+    },
+    {
+      "slug": "of-human-bondage",
+      "title": "Of Human Bondage",
+      "author": "W. Somerset Maugham",
+      "words": 259443,
+      "gutenbergId": 351,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/351/pg351.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/of-human-bondage"
+    },
+    {
+      "slug": "oliver-twist",
+      "title": "Oliver Twist",
+      "author": "Charles Dickens",
+      "words": 157969,
+      "gutenbergId": 730,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/730/pg730.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/oliver-twist"
+    },
+    {
+      "slug": "on-the-origin-of-species",
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "words": 151166,
+      "gutenbergId": 1228,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+      "note": "Not counted, because it is not part of the book itself: the index. ReadKinetic reads the whole file, so the app shows 155,526 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/on-the-origin-of-species"
+    },
+    {
+      "slug": "othello",
+      "title": "Othello",
+      "author": "William Shakespeare",
+      "words": 27926,
+      "gutenbergId": 1531,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1531/pg1531.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/othello"
+    },
+    {
+      "slug": "paradise-lost",
+      "title": "Paradise Lost",
+      "author": "John Milton",
+      "words": 79765,
+      "gutenbergId": 26,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/26/pg26.txt",
+      "note": "Not counted, because it is not part of the book itself: a Project Gutenberg volunteer's note on the history of the file. ReadKinetic reads the whole file, so the app shows 80,284 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/paradise-lost"
+    },
+    {
+      "slug": "persuasion",
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "words": 83334,
+      "gutenbergId": 105,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/105/pg105.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/persuasion"
+    },
+    {
+      "slug": "peter-pan",
+      "title": "Peter Pan",
+      "author": "J. M. Barrie",
+      "words": 47268,
+      "gutenbergId": 16,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/16/pg16.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/peter-pan"
+    },
+    {
+      "slug": "the-phantom-of-the-opera",
+      "title": "The Phantom of the Opera",
+      "author": "Gaston Leroux",
+      "words": 84704,
+      "gutenbergId": 175,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/175/pg175.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-phantom-of-the-opera"
+    },
+    {
+      "slug": "the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "words": 78965,
+      "gutenbergId": 174,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/174/pg174.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-picture-of-dorian-gray"
+    },
+    {
+      "slug": "a-portrait-of-the-artist-as-a-young-man",
+      "title": "A Portrait of the Artist as a Young Man",
+      "author": "James Joyce",
+      "words": 84824,
+      "gutenbergId": 4217,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/4217/pg4217.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-portrait-of-the-artist-as-a-young-man"
+    },
+    {
+      "slug": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "words": 122357,
+      "gutenbergId": 1342,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+      "note": "Not counted, because it is not part of the book itself: George Saintsbury's 1894 preface and the list of illustrations. ReadKinetic reads the whole file, so the app shows 127,302 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/pride-and-prejudice"
+    },
+    {
+      "slug": "the-prince-and-the-pauper",
+      "title": "The Prince and the Pauper",
+      "author": "Mark Twain",
+      "words": 69982,
+      "gutenbergId": 1837,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1837/pg1837.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-prince-and-the-pauper"
+    },
+    {
+      "slug": "a-princess-of-mars",
+      "title": "A Princess of Mars",
+      "author": "Edgar Rice Burroughs",
+      "words": 67436,
+      "gutenbergId": 62,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/62/pg62.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-princess-of-mars"
+    },
+    {
+      "slug": "the-prophet",
+      "title": "The Prophet",
+      "author": "Kahlil Gibran",
+      "words": 12491,
+      "gutenbergId": 58585,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/58585/pg58585.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-prophet"
+    },
+    {
+      "slug": "pygmalion",
+      "title": "Pygmalion",
+      "author": "George Bernard Shaw",
+      "words": 33552,
+      "gutenbergId": 3825,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/3825/pg3825.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/pygmalion"
+    },
+    {
+      "slug": "the-red-badge-of-courage",
+      "title": "The Red Badge of Courage",
+      "author": "Stephen Crane",
+      "words": 46093,
+      "gutenbergId": 73,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/73/pg73.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-red-badge-of-courage"
+    },
+    {
+      "slug": "robinson-crusoe",
+      "title": "Robinson Crusoe",
+      "author": "Daniel Defoe",
+      "words": 120919,
+      "gutenbergId": 521,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/521/pg521.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/robinson-crusoe"
+    },
+    {
+      "slug": "romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "words": 25957,
+      "gutenbergId": 1513,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1513/pg1513.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/romeo-and-juliet"
+    },
+    {
+      "slug": "a-room-with-a-view",
+      "title": "A Room with a View",
+      "author": "E. M. Forster",
+      "words": 66598,
+      "gutenbergId": 2641,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2641/pg2641.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-room-with-a-view"
+    },
+    {
+      "slug": "the-scarlet-letter",
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "words": 83817,
+      "gutenbergId": 25344,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/25344/pg25344.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-scarlet-letter"
+    },
+    {
+      "slug": "the-secret-adversary",
+      "title": "The Secret Adversary",
+      "author": "Agatha Christie",
+      "words": 75289,
+      "gutenbergId": 1155,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1155/pg1155.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-secret-adversary"
+    },
+    {
+      "slug": "the-secret-garden",
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "words": 80632,
+      "gutenbergId": 113,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/113/pg113.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-secret-garden"
+    },
+    {
+      "slug": "sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "words": 118860,
+      "gutenbergId": 161,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/161/pg161.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/sense-and-sensibility"
+    },
+    {
+      "slug": "siddhartha",
+      "title": "Siddhartha",
+      "author": "Hermann Hesse",
+      "words": 39157,
+      "gutenbergId": 2500,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2500/pg2500.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/siddhartha"
+    },
+    {
+      "slug": "silas-marner",
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "words": 70981,
+      "gutenbergId": 550,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/550/pg550.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/silas-marner"
+    },
+    {
+      "slug": "sons-and-lovers",
+      "title": "Sons and Lovers",
+      "author": "D. H. Lawrence",
+      "words": 160192,
+      "gutenbergId": 217,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/217/pg217.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/sons-and-lovers"
+    },
+    {
+      "slug": "the-sorrows-of-young-werther",
+      "title": "The Sorrows of Young Werther",
+      "author": "Johann Wolfgang von Goethe",
+      "words": 42500,
+      "gutenbergId": 2527,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2527/pg2527.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-sorrows-of-young-werther"
+    },
+    {
+      "slug": "the-souls-of-black-folk",
+      "title": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "words": 68624,
+      "gutenbergId": 408,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/408/pg408.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-souls-of-black-folk"
+    },
+    {
+      "slug": "the-sound-and-the-fury",
+      "title": "The Sound and the Fury",
+      "author": "William Faulkner",
+      "words": 96733,
+      "gutenbergId": 75170,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-sound-and-the-fury"
+    },
+    {
+      "slug": "dr-jekyll-and-mr-hyde",
+      "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "words": 25631,
+      "gutenbergId": 43,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/43/pg43.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/dr-jekyll-and-mr-hyde"
+    },
+    {
+      "slug": "a-study-in-scarlet",
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "words": 43427,
+      "gutenbergId": 244,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/244/pg244.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-study-in-scarlet"
+    },
+    {
+      "slug": "the-sun-also-rises",
+      "title": "The Sun Also Rises",
+      "author": "Ernest Hemingway",
+      "words": 67844,
+      "gutenbergId": 67138,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/67138/pg67138.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-sun-also-rises"
+    },
+    {
+      "slug": "a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "words": 135864,
+      "gutenbergId": 98,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/a-tale-of-two-cities"
+    },
+    {
+      "slug": "tarzan-of-the-apes",
+      "title": "Tarzan of the Apes",
+      "author": "Edgar Rice Burroughs",
+      "words": 85784,
+      "gutenbergId": 78,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/78/pg78.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/tarzan-of-the-apes"
+    },
+    {
+      "slug": "the-tempest",
+      "title": "The Tempest",
+      "author": "William Shakespeare",
+      "words": 17540,
+      "gutenbergId": 1540,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1540/pg1540.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-tempest"
+    },
+    {
+      "slug": "tess-of-the-durbervilles",
+      "title": "Tess of the d'Urbervilles",
+      "author": "Thomas Hardy",
+      "words": 150022,
+      "gutenbergId": 110,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/110/pg110.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/tess-of-the-durbervilles"
+    },
+    {
+      "slug": "the-three-musketeers",
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "words": 229421,
+      "gutenbergId": 1257,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1257/pg1257.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-three-musketeers"
+    },
+    {
+      "slug": "through-the-looking-glass",
+      "title": "Through the Looking-Glass",
+      "author": "Lewis Carroll",
+      "words": 29629,
+      "gutenbergId": 12,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/12/pg12.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/through-the-looking-glass"
+    },
+    {
+      "slug": "the-time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "words": 32446,
+      "gutenbergId": 35,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/35/pg35.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-time-machine"
+    },
+    {
+      "slug": "treasure-island",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "words": 68269,
+      "gutenbergId": 120,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/treasure-island"
+    },
+    {
+      "slug": "the-trial",
+      "title": "The Trial",
+      "author": "Franz Kafka",
+      "words": 83717,
+      "gutenbergId": 7849,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/7849/pg7849.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-trial"
+    },
+    {
+      "slug": "the-turn-of-the-screw",
+      "title": "The Turn of the Screw",
+      "author": "Henry James",
+      "words": 42277,
+      "gutenbergId": 209,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/209/pg209.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-turn-of-the-screw"
+    },
+    {
+      "slug": "twelfth-night",
+      "title": "Twelfth Night",
+      "author": "William Shakespeare",
+      "words": 21350,
+      "gutenbergId": 1526,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1526/pg1526.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/twelfth-night"
+    },
+    {
+      "slug": "twenty-thousand-leagues-under-the-sea",
+      "title": "Twenty Thousand Leagues Under the Sea",
+      "author": "Jules Verne",
+      "words": 104661,
+      "gutenbergId": 164,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/164/pg164.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/twenty-thousand-leagues-under-the-sea"
+    },
+    {
+      "slug": "ulysses",
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "words": 264852,
+      "gutenbergId": 4300,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/4300/pg4300.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/ulysses"
+    },
+    {
+      "slug": "uncle-toms-cabin",
+      "title": "Uncle Tom's Cabin",
+      "author": "Harriet Beecher Stowe",
+      "words": 180900,
+      "gutenbergId": 203,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/203/pg203.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/uncle-toms-cabin"
+    },
+    {
+      "slug": "up-from-slavery",
+      "title": "Up from Slavery",
+      "author": "Booker T. Washington",
+      "words": 73832,
+      "gutenbergId": 2376,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2376/pg2376.txt",
+      "note": "Not counted, because it is not part of the book itself: Walter Hines Page's introduction (Washington's own preface is kept). ReadKinetic reads the whole file, so the app shows 76,741 words for it.",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/up-from-slavery"
+    },
+    {
+      "slug": "the-velveteen-rabbit",
+      "title": "The Velveteen Rabbit",
+      "author": "Margery Williams",
+      "words": 3960,
+      "gutenbergId": 11757,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/11757/pg11757.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-velveteen-rabbit"
+    },
+    {
+      "slug": "walden",
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "words": 115768,
+      "gutenbergId": 205,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/walden"
+    },
+    {
+      "slug": "war-and-peace",
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "words": 563001,
+      "gutenbergId": 2600,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/war-and-peace"
+    },
+    {
+      "slug": "the-war-of-the-worlds",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "words": 60029,
+      "gutenbergId": 36,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/36/pg36.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-war-of-the-worlds"
+    },
+    {
+      "slug": "white-fang",
+      "title": "White Fang",
+      "author": "Jack London",
+      "words": 72122,
+      "gutenbergId": 910,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/910/pg910.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/white-fang"
+    },
+    {
+      "slug": "the-wind-in-the-willows",
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "words": 58414,
+      "gutenbergId": 289,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/289/pg289.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-wind-in-the-willows"
+    },
+    {
+      "slug": "winnie-the-pooh",
+      "title": "Winnie-the-Pooh",
+      "author": "A. A. Milne",
+      "words": 22971,
+      "gutenbergId": 67098,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/67098/pg67098.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/winnie-the-pooh"
+    },
+    {
+      "slug": "the-wonderful-wizard-of-oz",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "words": 39648,
+      "gutenbergId": 55,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/55/pg55.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-wonderful-wizard-of-oz"
+    },
+    {
+      "slug": "wuthering-heights",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "words": 115886,
+      "gutenbergId": 768,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/768/pg768.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/wuthering-heights"
+    },
+    {
+      "slug": "the-yellow-wallpaper",
+      "title": "The Yellow Wallpaper",
+      "author": "Charlotte Perkins Gilman",
+      "words": 6085,
+      "gutenbergId": 1952,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1952/pg1952.txt",
+      "pageUrl": "https://www.readkinetic.com/how-long-to-read/books/the-yellow-wallpaper"
+    }
+  ]
+}
