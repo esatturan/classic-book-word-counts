@@ -1,5 +1,7 @@
 # Word counts of classic public-domain books
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24841836.svg)](https://doi.org/10.5281/zenodo.24841836)
+
 Exact word counts for 143 classic books, counted from the Project Gutenberg plain-text file of each one, with reading times at 250 words per minute.
 
 Each book also has its own page with reading times at other speeds and a daily plan: https://www.readkinetic.com/how-long-to-read/books
@@ -21,4 +23,4 @@ CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You can use, share and
 
 ## Cite
 
-Turan, E. (2026). Word counts of classic public-domain books. ReadKinetic. https://www.readkinetic.com/how-long-to-read/books
+Turan, E. (2026). Word counts of classic public-domain books [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24841836

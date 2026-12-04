@@ -1,0 +1,8 @@
+{
+  "title": "Word counts of classic public-domain books",
+  "upload_type": "dataset",
+  "description": "Exact word counts for 143 classic public-domain books, counted from the Project Gutenberg plain-text file of each one, with reading times at 250 words per minute. Live copy and method: https://www.readkinetic.com/how-long-to-read/books",
+  "creators": [{ "name": "Turan, Esat" }],
+  "license": "cc-by-4.0",
+  "keywords": ["word count", "book length", "reading time", "Project Gutenberg", "public domain books"]
+}
